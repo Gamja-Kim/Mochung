@@ -647,6 +647,38 @@ button,input {
   color: #aaa7a0;
 }
 
+.wedding-day {
+  height: auto;
+}
+
+.wedding-day .scene-inner {
+  min-height: var(--panel-h);
+  height: auto;
+  padding-bottom: 64px;
+}
+
+.directions {
+  margin-top: clamp(12px, 2.8vh, 22px);
+  font: 14px/1.7 'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  word-break: keep-all;
+}
+
+.directions h4 {
+  margin: 0 0 6px;
+  font-size: 1em;
+}
+
+.directions ul {
+  margin: 0;
+  padding-inline-start: 1.15em;
+  text-align: start;
+  color: #bab8b2;
+}
+
+.directions .map-link {
+  margin-top: 14px;
+}
+
 .map-link {
   display: inline-block;
   border: 1px solid #5b5954;
